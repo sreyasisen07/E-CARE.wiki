@@ -8,5 +8,5 @@ Welcome to the CSE327.5 wiki!
 
 
 # pages
-* SRS
+* [SRS](https://github.com/sreyasisen07/CSE327.5/wiki/Software-Requirements-Specification)
 * Meeting Minutes
