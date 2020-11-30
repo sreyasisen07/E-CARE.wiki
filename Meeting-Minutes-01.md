@@ -7,8 +7,10 @@ Start Time: 8.00PM
 End Time: 9.00PM
 
 # Decisions 
-   * JAVA programming language selected for the language
+   * JAVA Script programming language is selected for the language
    * JQUERY is selected as a framework
+   * The front end of our system is HTML
+   * The background of our application is ORACLE GRID
 # Actions 
    * Research about at least two coding standards.
    * Came up with at least one Documentation Tool(Two if possible)
