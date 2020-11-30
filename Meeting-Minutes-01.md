@@ -7,7 +7,7 @@ Start Time: 8.00PM
 End Time: 9.00PM
 
 # Decisions 
-   * JavaScript programming language is selected for the language
+   * JavaScript programming language is selected for the project
    * JQUERY is selected as a framework
    * The front end of our system is HTML
    * The background of our application is ORACLE GRID
