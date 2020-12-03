@@ -18,6 +18,6 @@ End Time: 9.00PM
 
 |            Action           | Allocated team member(s) |  Deadline |
 |-----------------------------|--------------------------|-----------|
-| Research Coding Standards |           SEN,SS         | 02/12/2020|
-|    Documentation Tool   |           AAH,EHR.       | 02/12/2020 |
+| Research Coding Standards |           SEN,SS         | 05/12/2020|
+|    Documentation Tool   |           AAH,EHR.       | 05/12/2020 |
 
