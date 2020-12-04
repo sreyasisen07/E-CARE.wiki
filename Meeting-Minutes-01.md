@@ -7,10 +7,8 @@ Start Time: 8.00PM
 End Time: 9.00PM
 
 # Decisions 
-   * JavaScript programming language is selected for the project
-   * JQUERY is selected as a framework
-   * The front end of our system is HTML
-   * The background of our application is ORACLE GRID
+   * Python programming language is selected for the project
+   * Django is selected as a FrameWork.
 
 # Actions 
    * Research about at least two coding standards.
