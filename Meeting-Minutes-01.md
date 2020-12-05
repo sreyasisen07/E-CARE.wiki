@@ -11,7 +11,7 @@ End Time: 9.00PM
    * PHP programming language is selected for the project
    * Laravel 8.0 is selected as a Framework.
    * The front end of our system is HTML, CSS3, Bootstrap4.5 and JS ES6. 
-   * The database of our project is mysql MariaDB Server.
+   * The database of our project is Mysql MariaDB Server.
 
 # Actions 
    * Research about at least two coding standards.
