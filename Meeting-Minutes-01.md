@@ -8,12 +8,10 @@ End Time: 9.00PM
 
 # Decisions
  
-   * python3 programming language is selected for the project
-   * Django is selected as a FrameWork.
-   * The front end of our system is HTML, CSS, Bootstrap and jinja. 
-   * The database of our application is postgressql
-   * The container will be set on Docker-compose
-
+   * PHP programming language is selected for the project
+   * Laravel 8.0 is selected as a Framework.
+   * The front end of our system is HTML, CSS3, Bootstrap4.5 and JS ES6. 
+   * The database of our project is mysql MariaDB Server.
 
 # Actions 
    * Research about at least two coding standards.
