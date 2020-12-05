@@ -1,0 +1,11 @@
+# Decisions
+
+* PHP standard format for coding will be used as a Coding standard for the project. (sample format is uploaded in slack and GitHub Wiki)
+
+* Documentation tool “ ” is selected for the project.
+
+# Actions
+
+* Complete Use case diagram.
+* Complete Use case details.
+* Complete database schema draft for each function.
