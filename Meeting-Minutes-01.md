@@ -6,9 +6,14 @@ Start Time: 8.00PM
 
 End Time: 9.00PM
 
-# Decisions 
-   * Python programming language is selected for the project
+# Decisions
+ 
+   * python3 programming language is selected for the project
    * Django is selected as a FrameWork.
+   * The front end of our system is HTML, CSS, Bootstrap and jinja. 
+   * The database of our application is postgressql
+   * The container will be set on Docker-compose
+
 
 # Actions 
    * Research about at least two coding standards.
