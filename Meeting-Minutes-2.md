@@ -10,3 +10,7 @@
 * Complete Use case details.
 * Complete database schema draft for each function.
 
+|            Action           | Allocated team member(s) |  Deadline |
+|-----------------------------|--------------------------|-----------|
+| Use case Diagram            |           SEN,SS         | 12/12/2020|
+| Database Schema             |           AAH,EHR.       | 12/12/2020 |
