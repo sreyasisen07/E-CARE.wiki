@@ -3,7 +3,7 @@ A documentation generator is a programming tool that generates software document
 
 ## Installation Process:
 Follow the steps showed in the YouTube Video (Link Given)
-Link: [Installation](https://youtu.be/KvZE9a5wJHE)/n
+Link: [Installation](https://youtu.be/KvZE9a5wJHE)
 
 For details, click on the link below:
 [PhpDocumentor Overview ](https://www.phpdoc.org/)
