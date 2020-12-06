@@ -2,4 +2,4 @@
 
 
 
-* [SRS PDF version](https://github.com/sreyasisen07/CSE327.5/blob/main/CSE327_srs.pdf)
+* [SRS PDF version](https://github.com/sreyasisen07/E-CARE/blob/main/SRS_CSE327_FINAL_UPDATE.pdf)
