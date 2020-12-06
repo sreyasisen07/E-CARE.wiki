@@ -441,3 +441,5 @@ Coding standards are collections of coding rules, guidelines, and best practices
              // method body
          }
      }
+## official site for PSR-2 link is given below
+(https://www.php-fig.org/psr/psr-2/)
