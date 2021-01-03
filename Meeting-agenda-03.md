@@ -19,3 +19,4 @@
   1. Need github wiki pages to document project details.
   2. Allocate every team member to study and research about unit testing tools. They should come up with at-least unit testing tools.
   3. Allocate team members at least two functions each to work on.
+  4.Each member should start working on coding for selected functions.
