@@ -1,7 +1,8 @@
 # Meeting Agenda - 3
-## Date / Media: 3rd january 2021, via google meet
 
-## Meeting time: 7.00PM
+*  Date / Media: 3rd january 2021, via google meet
+
+* Meeting time: 7.00PM
 
 # Reminders -
  1. The next three days, we are going to study Unit testing tools.
