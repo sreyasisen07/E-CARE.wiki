@@ -18,13 +18,13 @@ Globally installing the PHAR involves the same procedure as manually installing 
 
 5. Create a wrapping batch script (results in C:\bin\phpunit.cmd):
 
-     *C:\Users\username> cd C:\bin
-     *C:\bin> echo @php "%~dp0phpunit.phar" %* > phpunit.cmd
-     *C:\bin> exit
+ ### C:\Users\username> cd C:\bin
+ ### C:\bin> echo @php "%~dp0phpunit.phar" %* > phpunit.cmd
+ ### C:\bin> exit
 
 6. Open a new command line and confirm that you can execute PHPUnit from any path:
 
-     *C:\Users\username> phpunit --version
-     *PHPUnit x.y.z by Sebastian Bergmann and contributors.
+### C:\Users\username> phpunit --version
+### PHPUnit x.y.z by Sebastian Bergmann and contributors.
 
 For Cygwin and/or MingW32 (e.g., TortoiseGit) shell environments, you may skip step 5. above, simply save the file as phpunit (without .phar extension), and make it executable via chmod 775 phpunit.
