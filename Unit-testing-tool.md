@@ -28,3 +28,8 @@ Globally installing the PHAR involves the same procedure as manually installing 
            * PHPUnit x.y.z by Sebastian Bergmann and contributors.
 
 For Cygwin and/or MingW32 (e.g., TortoiseGit) shell environments, you may skip step 5. above, simply save the file as phpunit (without .phar extension), and make it executable via chmod 775 phpunit.
+
+
+
+## Follow the steps showed in the YouTube Video (Link Given)
+   Link: [Installation](https://youtu.be/fYuVyQC-edQ) 
