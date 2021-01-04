@@ -1,1 +1,23 @@
-So our main functions are
+# 4. Title: For Lab reports and Medical Expenses:
+
+### Actor: User
+### Scenario:
+
+1. User has to consult with his doctor for checking his/her health condition.
+2. After consulting, the doctor would give him some suggestion or test if needed
+3. In the lab reports section users can check the medicine list
+3. If everything is okay, the user will click the medical expenses button to check his expenses.
+
+
+### Exception:
+
+1. Sometimes, there will be no need for testing, then the doctor can directly give the patient the medicine list and can tell him to contact after some days.
+
+### Precondition:
+1. User must take an appointment.
+2. User must select the category of a doctor in terms of their need.
+
+### Postcondition:
+1.Successful: The user can check everything the doctor has given to him.
+2. Unsuccessful: The user can’t understand what the doctors meant.
+3. Exception: Both stay on the same page if possible
