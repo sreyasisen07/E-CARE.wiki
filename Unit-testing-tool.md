@@ -1,12 +1,12 @@
 # Unit Testing Tool: (PHPUnit)
 
-PHPUnit is one of the oldest and most well-known unit testing packages for PHP. It is primarily designed for unit testing, which means testing your code in the smallest components possible, but it is also incredibly flexible and can be used for a lot more than just unit testing.
-PHPUnit includes a lot of simple and flexible assertions that allow you to easily test your code, which works really well when you are testing specific components. It does mean, however, that testing more advanced code such as controllers and form submission validation can be a lot more complicated.
-To help make things easier for developers, the Laravel PHP framework includes a collection of application test helpers, which allow you to write very simple PHPUnit tests to test complex parts of your application.
+****PHPUnit is one of the oldest and most well-known unit testing packages for PHP. It is primarily designed for unit testing, which means testing your code in the smallest components possible, but it is also incredibly flexible and can be used for a lot more than just unit testing.
+****PHPUnit includes a lot of simple and flexible assertions that allow you to easily test your code, which works really well when you are testing specific components. It does mean, however, that testing more advanced code such as controllers and form submission validation can be a lot more complicated.
+To help make things easier for developers, the Laravel PHP framework includes a collection of application test helpers, which allow you to write very simple ****PHPUnit tests to test complex parts of your application.
 
 ## Installation Process:
 
-Globally installing the PHAR involves the same procedure as manually installing Composer on Windows:
+Globally installing the PHAR involves the same procedure as manually installing Composer on ****Windows:
 
 1. Create a directory for PHP binaries; e.g., C:\bin
 
