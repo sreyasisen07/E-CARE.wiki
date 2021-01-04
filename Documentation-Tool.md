@@ -11,11 +11,13 @@ If you have Windows, and are running WAMP, this is the step by step installation
 4. Open CMD and type in composer. If something starts happening, Composer is installed correctly.
 5. Go to the directory that you want to install phpDocumentor.
 6. In your project directory, create a JSON file. Name it, composer.json and add the following code to it
+
                  {
                     "require-dev": {
                             "phpdocumentor/phpdocumentor": "2.*"
                           }
                  }
+
 7. For example, let's say that your project directory is located in C:/wamp/www/your_project, you're going to want to open CMD and make sure that you've 
    navigated to that directory. Remember cd ../ to move up a directory. If you're in C:/ then type in cd C:/wamp/www/your_project to get into that 
    directory.
