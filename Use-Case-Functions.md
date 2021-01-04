@@ -22,6 +22,7 @@ Actor: User
 2. Unsuccessful: The user can’t understand what the doctors meant.
 3. Exception: Both stay on the same page if possible.
 
+Actor: User
 ### 5. Title: Feedback
 
 **User:**
