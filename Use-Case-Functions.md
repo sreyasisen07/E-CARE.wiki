@@ -1,4 +1,4 @@
-### # 4. Title: For Lab reports and Medical Expenses:
+### 4. Title: For Lab reports and Medical Expenses:
 
 Actor: User
 **Scenario:**
@@ -20,4 +20,25 @@ Actor: User
 **Postcondition:**
 1. Successful: The user can check everything the doctor has given to him.
 2. Unsuccessful: The user can’t understand what the doctors meant.
-3. Exception: Both stay on the same page if possible
+3. Exception: Both stay on the same page if possible.
+
+### 5. Title: Feedback
+
+**User:**
+1.User will be able to see their profile page history
+2. User can check their prescriptions from a list where prescriptions will appear by date, they were assigned to them.
+
+**Exception:**
+
+1. Sometimes a doctor can give wrong feed
+
+**Precondition:**
+1. User must have a device with an internet connection
+2. User must take appointments.
+3. User must need to follow the prescription.
+
+**Postcondition:**
+1. Successful: User faces no problem communicating with the doctor and followed the reports and give nice feedback to the doctor.
+2. Unsuccessful: Due to the online e care system, Doctor didn’t give the user a proper solution.
+3. Exception: Redirect the main page
+
