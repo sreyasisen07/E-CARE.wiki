@@ -34,9 +34,9 @@ If you have Windows, and are running WAMP, this is the step by step installation
     "C:\wamp\www\your_project\docs" --template "responsive-twig"
 
 
-Follow the steps showed in the YouTube Video (Link Given)
+## Follow the steps showed in the YouTube Video (Link Given)
 Link: [Installation](https://youtu.be/KvZE9a5wJHE)
 
-For details, click on the link below:
+## For details, click on the link below:
 [PhpDocumentor Overview ](https://www.phpdoc.org/)
 
