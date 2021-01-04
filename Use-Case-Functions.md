@@ -18,6 +18,6 @@ Actor: User
 2. User must select the category of a doctor in terms of their need.
 
 **Postcondition:**
-1.Successful: The user can check everything the doctor has given to him.
+1. Successful: The user can check everything the doctor has given to him.
 2. Unsuccessful: The user can’t understand what the doctors meant.
 3. Exception: Both stay on the same page if possible
