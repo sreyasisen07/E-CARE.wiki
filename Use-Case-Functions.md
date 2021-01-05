@@ -48,30 +48,30 @@ Actor: User
 2. Unsuccessful: The appointment will not be set because of invalid information or doctors unavailability in desired time.
 
 
-### 3. Title: For Login:
+### 3. Title: For getting E-prescription:
 
 Actor: User
 **Scenario:**
 
-1. User has to open the homepage.
-2. In order to login to the webpage the user has to have an account of either a doctor, patient or admin.
-3. If everything is okay, the user will click the login button to log in to the portal.
+1. User logs in to the system
+2. User does a online meeting with the doctor. 
+3. Based on the meeting advising doctor provides a E-prescription.
+4. User goes to the Prescriptions page and clicks on the E-prescription document.
 
 
 **Exception:**
 
-1. The user will be redirected to the landing page with the message "username or password invalid".
+1. User Does not have any E-prescription.
 
 **Precondition:**
-1. User must have an account of either a doctor, patient, or admin of the portal.
-2. User must give proper credentials(login username and password) in order to log in.
+1. User must have an account of patient.
+2. User must make appointment and have a meeting from doctor.
+3. Doctor must provide an E-prescription.
 
 **Postcondition:**
-1. Successful: The user will start a login session and will be able to see all the contents of the portal and use the service.
-2. Unsuccessful: The user will be redirected to the landing page with a message "username or password invalid".
+1. Successful: The user will be able to see the E-prescription document provided by doctor.
+2. Unsuccessful: The user will be redirected to the E-prescription page with a message "No prescription available".
 3. Exception: redirect to server error page with error code.
-
-
 
 
 ### 4. Title: For Lab reports and Medical Expenses:
