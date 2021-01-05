@@ -1,4 +1,4 @@
-### 1. Title: For Login:
+### Title: For Login:
 
 Actor: User
 **Scenario:**
@@ -22,7 +22,7 @@ Actor: User
 3. Exception: redirect to server error page with error code.
 
 
-### 2. Title: For making Appointments:
+### Title: For making Appointments:
 
 Actor: User
 **Scenario:**
@@ -48,7 +48,7 @@ Actor: User
 2. Unsuccessful: The appointment will not be set because of invalid information or doctors unavailability in desired time.
 
 
-### 3. Title: For getting E-prescription:
+### Title: For getting E-prescription:
 
 Actor: User
 **Scenario:**
@@ -74,7 +74,7 @@ Actor: User
 3. Exception: redirect to server error page with error code.
 
 
-### 4. Title: For Lab reports and Medical Expenses:
+### Title: For Lab reports and Medical Expenses:
 
 Actor: User
 **Scenario:**
@@ -99,7 +99,7 @@ Actor: User
 3. Exception: Both stay on the same page if possible.
 
 Actor: User
-### 5. Title: Feedback
+### Title: Feedback
 
 **User:**
 1.User will be able to see their profile page history
