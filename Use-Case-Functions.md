@@ -22,12 +22,40 @@ Actor: User
 3. Exception: redirect to server error page with error code.
 
 
-### 1. Title: For making Appointments:
+### 2. Title: For making Appointments:
 
 Actor: User
 **Scenario:**
 
 1. User has to log into the portal.
+2. User goes to make appointment page.
+3. User creates a new appointment with a doctor.
+4. User fills the necessary fields(appointment time, doctor and others).
+5. User presses make appointment button.
+
+
+**Exception:**
+
+1. The appointment will not be set showing error message.
+
+**Precondition:**
+1. User must have an account of a patient.
+2. User must give valid information to make appointment form.
+3. User must give valid time for doctors availability.
+
+**Postcondition:**
+1. Successful: The user will setup an online meeting appointment with the desired doctor on said time.
+2. Unsuccessful: The appointment will not be set because of invalid information or doctors unavailability in desired time.
+
+
+### 3. Title: For Login:
+
+Actor: User
+**Scenario:**
+
+1. User has to open the homepage.
+2. In order to login to the webpage the user has to have an account of either a doctor, patient or admin.
+3. If everything is okay, the user will click the login button to log in to the portal.
 
 
 **Exception:**
@@ -35,15 +63,13 @@ Actor: User
 1. The user will be redirected to the landing page with the message "username or password invalid".
 
 **Precondition:**
-1. User must have an account of a patient.
+1. User must have an account of either a doctor, patient, or admin of the portal.
 2. User must give proper credentials(login username and password) in order to log in.
 
 **Postcondition:**
 1. Successful: The user will start a login session and will be able to see all the contents of the portal and use the service.
 2. Unsuccessful: The user will be redirected to the landing page with a message "username or password invalid".
 3. Exception: redirect to server error page with error code.
-
-
 
 
 
