@@ -117,5 +117,31 @@ Actor: User
 **Postcondition:**
 1. Successful: User faces no problem communicating with the doctor and followed the reports and give nice feedback to the doctor.
 2. Unsuccessful: Due to the online e care system, Doctor didn’t give the user a proper solution.
-3. Exception: Redirect the main page
+3. Exception: Redirect the main page.
+
+### Title: History of the patients.
+
+****Actor: Admin, Doctor****
+
+**Scenario:**
+1. User have to logged into the system.
+2. User goes to see the patient’s history page.
+3. User can see the history of the patient if that patient had any.
+4. User can see patient’s history and personal information that are provided.
+
+**Exception:**
+1. Too many server requests are not controllable for the server.
+2. Too much user at a same time can cause server traffic.
+3. User Input error.
+
+**Precondition:**
+1. Doctors have a device with internet connectivity.
+2. Doctors are registered.
+3. Doctors are logged in.
+4. Hospitals have the patient’s information.
+
+**Postcondition:**
+1. Successful: User can see patients’ information.
+2. Unsuccessful: Due to server problem user can see an error message and system will ask for try again.
+3. Exception: Stay in the same page if possible.
 
