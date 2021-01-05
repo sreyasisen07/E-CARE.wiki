@@ -1,4 +1,4 @@
-### Title: For Login:
+### 1. Title: For Login:
 
 Actor: User
 **Scenario:**
@@ -48,7 +48,7 @@ Actor: User
 2. Unsuccessful: The appointment will not be set because of invalid information or doctors unavailability in desired time.
 
 
-### Title: For getting E-prescription:
+### 2.  Title: For getting E-prescription:
 
 Actor: User
 **Scenario:**
@@ -74,7 +74,7 @@ Actor: User
 3. Exception: redirect to server error page with error code.
 
 
-### Title: For Lab reports and Medical Expenses:
+### 3. Title: For Lab reports and Medical Expenses:
 
 Actor: User
 **Scenario:**
@@ -98,11 +98,12 @@ Actor: User
 2. Unsuccessful: The user can’t understand what the doctors meant.
 3. Exception: Both stay on the same page if possible.
 
-Actor: User
-### Title: Feedback
+### 4. Title: Feedback
 
-**User:**
-1.User will be able to see their profile page history
+Actor: User
+
+**Scenario:**
+1. User will be able to see their profile page history
 2. User can check their prescriptions from a list where prescriptions will appear by date, they were assigned to them.
 
 **Exception:**
@@ -119,7 +120,7 @@ Actor: User
 2. Unsuccessful: Due to the online e care system, Doctor didn’t give the user a proper solution.
 3. Exception: Redirect the main page.
 
-### Title: History of the patients.
+### 5. Title: History of the patients.
 
 ****Actor: Admin, Doctor****
 
