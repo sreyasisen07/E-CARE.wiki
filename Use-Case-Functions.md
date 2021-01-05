@@ -22,7 +22,7 @@ Actor: User
 3. Exception: redirect to server error page with error code.
 
 
-### Title: For making Appointments:
+### 2. Title: For making Appointments:
 
 Actor: User
 **Scenario:**
@@ -48,7 +48,7 @@ Actor: User
 2. Unsuccessful: The appointment will not be set because of invalid information or doctors unavailability in desired time.
 
 
-### 2.  Title: For getting E-prescription:
+### 3.  Title: For getting E-prescription:
 
 Actor: User
 **Scenario:**
@@ -74,7 +74,7 @@ Actor: User
 3. Exception: redirect to server error page with error code.
 
 
-### 3. Title: For Lab reports and Medical Expenses:
+### 4. Title: For Lab reports and Medical Expenses:
 
 Actor: User
 **Scenario:**
@@ -98,7 +98,7 @@ Actor: User
 2. Unsuccessful: The user can’t understand what the doctors meant.
 3. Exception: Both stay on the same page if possible.
 
-### 4. Title: Feedback
+### 5. Title: Feedback
 
 Actor: User
 
@@ -120,7 +120,7 @@ Actor: User
 2. Unsuccessful: Due to the online e care system, Doctor didn’t give the user a proper solution.
 3. Exception: Redirect the main page.
 
-### 5. Title: History of the patients.
+### 6. Title: History of the patients.
 
 ****Actor: Admin, Doctor****
 
