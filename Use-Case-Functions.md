@@ -1,8 +1,8 @@
 ###  Title: For Login:
 
 Actor: User
-**Scenario:**
 
+**Scenario:**
 1. User has to open the homepage.
 2. In order to login to the webpage the user has to have an account of either a doctor, patient or admin.
 3. If everything is okay, the user will click the login button to log in to the portal.
@@ -25,8 +25,8 @@ Actor: User
 ###  Title: For making Appointments:
 
 Actor: User
-**Scenario:**
 
+**Scenario:**
 1. User has to log into the portal.
 2. User goes to make appointment page.
 3. User creates a new appointment with a doctor.
@@ -51,8 +51,8 @@ Actor: User
 ###   Title: For getting E-prescription:
 
 Actor: User
-**Scenario:**
 
+**Scenario:**
 1. User logs in to the system
 2. User does a online meeting with the doctor. 
 3. Based on the meeting advising doctor provides a E-prescription.
@@ -77,8 +77,8 @@ Actor: User
 ###  Title: For Lab reports and Medical Expenses:
 
 Actor: User
-**Scenario:**
 
+**Scenario:**
 1. User has to consult with his doctor for checking his/her health condition.
 2. After consulting, the doctor would give him some suggestion or test if needed
 3. In the lab reports section users can check the medicine list
