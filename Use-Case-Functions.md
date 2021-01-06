@@ -146,3 +146,56 @@ Actor: User
 2. Unsuccessful: Due to server problem user can see an error message and system will ask for try again.
 3. Exception: Stay in the same page if possible.
 
+### 7. Title:Emergency Section
+
+****Actor: Admin, Doctor,Patient****
+
+**Scenario:**
+1. User have to logged into the system.
+2. User goes to see the emergency section highlighted in red color
+3. User can see the history of the patient if that patient had any.
+4. User can see patient’s history and personal information that are provided.
+
+**Exception:**
+
+1. Too much user at a same time can cause server traffic.
+2. User Input error.
+
+**Precondition:**
+1. User have a device with internet connectivity.
+2. User are registered.
+3. Users are logged in.
+
+
+**Postcondition:**
+1. Successful: User can take appointment in emergency section.
+2. Unsuccessful: Due to server problem user can see an error message and system will ask for try again.
+3. Exception: Stay in the same page if possible.
+
+
+
+### 8. Title: Online Medicine Order
+
+****Actor: Admin, Patient****
+
+**Scenario:**
+1. User have to logged into the system.
+2. User goes to see order medicine in the top most corner.
+3. User can see the history of the patients.
+4. User can see patient’s prescribed medicine names.
+
+**Exception:**
+1. If the user failed to submit the prescription he might not complete his order 
+2. Too much user at a same time can cause server traffic.
+
+
+**Precondition:**
+1. User have a device with internet connectivity.
+2. User are registered.
+3. Users are logged in.
+
+
+**Postcondition:**
+1. Successful: User can order his desired medicines.He can get a free home delivery.
+2. Unsuccessful: Due to server problem user can see an error message and system will ask for try again.
+3. Exception: Stay in the same page if possible.
