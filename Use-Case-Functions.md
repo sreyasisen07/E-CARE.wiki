@@ -1,11 +1,12 @@
 ###  Title: For Login:
 
-Actor: User
+**Actor: Patient** 
 
 **Scenario:**
 1. User has to open the homepage.
-2. In order to login to the webpage the user has to have an account of either a doctor, patient or admin.
+2. In order to login to the webpage the user has to have an account of patient.
 3. If everything is okay, the user will click the login button to log in to the portal.
+4. User clicks the patient login portal and gives his/hers credentials.
 
 
 **Exception:**
@@ -13,8 +14,29 @@ Actor: User
 1. The user will be redirected to the landing page with the message "username or password invalid".
 
 **Precondition:**
-1. User must have an account of either a doctor, patient, or admin of the portal.
-2. User must give proper credentials(login username and password) in order to log in.
+1. User must have an account of patient of the portal.
+2. User must give proper credentials(login email and password) in order to log in.
+
+**Postcondition:**
+1. Successful: The user will start a login session and will be able to see all the contents of the portal and use the service.
+2. Unsuccessful: The user will be redirected to the landing page with a message "username or password invalid".
+3. Exception: redirect to server error page with error code.
+
+**Actor: Doctor**
+
+**Scenario:**
+1. User has to open the homepage.
+2. In order to login to the webpage the user has to have an account of  a doctor.
+3. If everything is okay, the user will click the login button to log in to the portal.
+4. User clicks the doctor login portal and gives his/hers credentials.
+
+**Exception:**
+
+1. The user will be redirected to the landing page with the message "username or password invalid".
+
+**Precondition:**
+1. User must have an account of doctor of the portal.
+2. User must give proper credentials(login email and password) in order to log in.
 
 **Postcondition:**
 1. Successful: The user will start a login session and will be able to see all the contents of the portal and use the service.
@@ -22,9 +44,34 @@ Actor: User
 3. Exception: redirect to server error page with error code.
 
 
+**Actor: Admin**
+
+**Scenario:**
+1. User has to open the homepage.
+2. In order to login to the webpage the user has to have an account of an admin.
+3. If everything is okay, the user will click the login button to log in to the portal.
+4. User clicks the admin login portal and gives his/hers credentials.
+
+**Exception:**
+
+1. The user will be redirected to the landing page with the message "username or password invalid".
+
+**Precondition:**
+1. User must have an account of admin of the portal.
+2. User must give proper credentials(login email and password) in order to log in.
+
+**Postcondition:**
+1. Successful: The user will start a login session and will be able to see all the contents of the portal and use the service.
+2. Unsuccessful: The user will be redirected to the landing page with a message "username or password invalid".
+3. Exception: redirect to server error page with error code.
+
+
+
+
+
 ###  Title: For making Appointments:
 
-Actor: User
+Actor: Patient
 
 **Scenario:**
 1. User has to log into the portal.
@@ -50,7 +97,8 @@ Actor: User
 
 ###   Title: For getting E-prescription:
 
-Actor: User
+Actor: Patient
+Actor: Doctor
 
 **Scenario:**
 1. User logs in to the system
