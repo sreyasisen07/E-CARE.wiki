@@ -3,7 +3,7 @@
 **Actor: Patient** 
 
 **Scenario:**
-1. \Actor has to open the homepage.
+1. Actor has to open the homepage.
 2. In order to login to the webpage the actor has to have an account of patient.
 3. If everything is okay, the patient will click the login button to log in to the portal.
 4. Actor clicks the patient login portal and gives his/hers credentials.
