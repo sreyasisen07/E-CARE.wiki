@@ -1,4 +1,4 @@
-### 1. Title: For Login:
+###  Title: For Login:
 
 Actor: User
 **Scenario:**
@@ -22,7 +22,7 @@ Actor: User
 3. Exception: redirect to server error page with error code.
 
 
-### 2. Title: For making Appointments:
+###  Title: For making Appointments:
 
 Actor: User
 **Scenario:**
@@ -48,7 +48,7 @@ Actor: User
 2. Unsuccessful: The appointment will not be set because of invalid information or doctors unavailability in desired time.
 
 
-### 3.  Title: For getting E-prescription:
+###   Title: For getting E-prescription:
 
 Actor: User
 **Scenario:**
@@ -74,7 +74,7 @@ Actor: User
 3. Exception: redirect to server error page with error code.
 
 
-### 4. Title: For Lab reports and Medical Expenses:
+###  Title: For Lab reports and Medical Expenses:
 
 Actor: User
 **Scenario:**
@@ -98,7 +98,7 @@ Actor: User
 2. Unsuccessful: The user can’t understand what the doctors meant.
 3. Exception: Both stay on the same page if possible.
 
-### 5. Title: Feedback
+###  Title: Feedback
 
 Actor: User
 
@@ -120,7 +120,7 @@ Actor: User
 2. Unsuccessful: Due to the online e care system, Doctor didn’t give the user a proper solution.
 3. Exception: Redirect the main page.
 
-### 6. Title: History of the patients.
+###  Title: History of the patients.
 
 ****Actor: Admin, Doctor****
 
@@ -146,9 +146,9 @@ Actor: User
 2. Unsuccessful: Due to server problem user can see an error message and system will ask for try again.
 3. Exception: Stay in the same page if possible.
 
-### 7. Title:Emergency Section
+###  Title: Emergency Section
 
-****Actor: Admin, Doctor,Patient****
+****Actor: Admin, Doctor, Patient****
 
 **Scenario:**
 1. User have to logged into the system.
@@ -174,7 +174,7 @@ Actor: User
 
 
 
-### 8. Title: Online Medicine Order
+###  Title: Online Medicine Order
 
 ****Actor: Admin, Patient****
 
@@ -196,6 +196,6 @@ Actor: User
 
 
 **Postcondition:**
-1. Successful: User can order his desired medicines.He can get a free home delivery.
+1. Successful: User can order his desired medicines. He can get a free home delivery.
 2. Unsuccessful: Due to server problem user can see an error message and system will ask for try again.
 3. Exception: Stay in the same page if possible.
